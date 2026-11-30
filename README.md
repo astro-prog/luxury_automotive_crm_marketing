@@ -8,8 +8,8 @@
 
 ## Project Links
 
-- **Medium Case Study:** [Insert Medium article link]
-- **Canva Campaign Creative:** [Insert Canva design lin]
+- **Medium Case Study:** [Read the full case study](MEDIUM_URL)
+- **Canva Campaign Creative:** [View campaign design](https://canva.link/389v5foj8zaox3e)
 
 ---
 
