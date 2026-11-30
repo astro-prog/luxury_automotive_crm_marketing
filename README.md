@@ -8,8 +8,8 @@
 
 ## Project Links
 
-- **Medium Case Study:** [Read The case study]()
-- **Canva Campaign Creative:** [View the poster]()
+- **Medium Case Study:** [Read The case study](https://medium.com/@asthaadhikary11/from-data-to-desire-the-art-of-luxury-automotive-marketing-c25a471549a8?sharedUserId=asthaadhikary11)
+- **Canva Campaign Creative:** [View the poster](https://canva.link/389v5foj8zaox3e)
 
 ---
 
